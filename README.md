@@ -1,26 +1,20 @@
-# Portfólio - Mikael
+# Portfólio | Mikael Sousa
 
-Este repositório contém meu portfólio profissional desenvolvido para apresentar minha trajetória acadêmica, experiência e projetos na área de tecnologia.
+Estudante de Engenharia Eletrônica no IFSC, estagiário de P&D e formado em Análise e Desenvolvimento de Sistemas. Este portfólio reúne projetos acadêmicos e pessoais de eletrônica, software e automação.
 
-## Sobre mim
-Sou formado em Análise e Desenvolvimento de Sistemas e atualmente curso Engenharia Eletrônica no IFSC. Tenho experiência em desenvolvimento web, suporte técnico e análise de dados.
+**[Abrir o portfólio](https://mikaell88.github.io/minhapagina/)**
 
-## Tecnologias utilizadas
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub Pages
+## Projetos em destaque
 
-## Projetos apresentados
-- Aumigo (projeto acadêmico)
-- Projeto de análise de dados desenvolvido durante estágio
-- Sistema de login com React e NestJS
-- Outros projetos acadêmicos e pessoais
+- **[Au-migo](https://github.com/Mikaell88/Au-migo):** projeto de conclusão de ADS desenvolvido em equipe para conectar tutores de animais a passeadores.
+- **Esteira de triagem:** projeto acadêmico de Eletrônica Digital. Classifica caixas por presença, peso, altura e largura. Circuito simulado em Proteus e Tinkercad.
+- **Previsão do tempo e informações de países:** projeto em JavaScript que integra APIs para consultar clima, conversão de moeda e dados de países.
+- **Organização de imagens:** automação em Python que separa arquivos em pastas com base em padrões definidos.
 
-## Acesse o portfólio
-https://mikaell88.github.io/minhapagina/
+## Sobre este site
+
+Site estático desenvolvido com HTML, CSS e JavaScript e hospedado no GitHub Pages. Para ver localmente, abra o arquivo `index.html` no navegador.
 
 ## Contato
-GitHub: https://github.com/Mikaell88  
-LinkedIn: https://www.linkedin.com/in/mikael-sousa-808b98298/
+
+[GitHub](https://github.com/Mikaell88) · [LinkedIn](https://www.linkedin.com/in/mikael-sousa-808b98298/)
